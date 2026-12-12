@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizRoll — school quizzes</title>
+    <meta name="description" content="QuizRoll — free school quizzes in 20 subjects for grades 1–11, or let the dice pick a random quiz.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jomhuria&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/hotbar_logo.png">
+    <link rel="stylesheet" href="style.css">
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115026427', 'ym');
+
+        ym(115026427, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/115026427" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+</head>
+<body>
+    <header class="header">
+        <a class="header__logo" href="index.html"><img src="images/logo.png" alt="QuizRoll"></a>
+        <nav class="header__nav nav">
+            <a class="nav__link" href="categories.html">Categories</a>
+            <a class="nav__link" href="quiz.html">Random</a>
+            <a class="nav__link" href="about.html">About</a>
+        </nav>
+    </header>
+    <main>
+        <div class="quiz-card">
+            <label class="quiz-card__title" for="subject">Choose a subject</label>
+            <select class="quiz-card__select" id="subject"></select>
+            <label class="quiz-card__title" for="grade">Choose your grade level</label>
+            <select class="quiz-card__select" id="grade">
+                <option value="1">1st Grade</option>
+                <option value="2">2nd Grade</option>
+                <option value="3">3rd Grade</option>
+                <option value="4">4th Grade</option>
+                <option value="5" selected>5th Grade</option>
+                <option value="6">6th Grade</option>
+                <option value="7">7th Grade</option>
+                <option value="8">8th Grade</option>
+                <option value="9">9th Grade</option>
+                <option value="10">10th Grade</option>
+                <option value="11">11th Grade</option>
+            </select>
+            <div class="quiz-card__buttons">
+                <button class="button" id="start">Start Quiz</button>
+                <button class="button button--yellow" id="random">🎲 Surprise me</button>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2026 QuizRoll</p>
+    </footer>
+    <script src="js/questions.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
